@@ -1,43 +1,19 @@
-#Format of the commit message
+#PR Naming
 
-`<type>(<scope>): <subject>` `<BLANK LINE>` `<body>` `<BLANK LINE>` `<footer>`
+`#<story-id> story description`
 
-Any line cannot be longer than a 100 characters, meaning be concise.
+**Example**
 
-**Subject line** `<type>` should be:
+`#869522144 Build HQ for meetings`
 
-* feature
-* bug
-* chore
-* release
-* refactor
-* documentation
-* style
-* test
+#PR Description Template (Markdown)
 
-`<scope>` should be something specific to the commit change. For example:
+The description should contain the following headings and the related content:
 
-* costume
-* flight
-* fighting-style
-* fan-base
-* logo and so on.
-
-`<subject>` text should:
-
-* use present tense: "save" not "saved" or "saving"
-* not capitalize first letter i.e no "Carry to safety"
-* not end with a dot (.)
-
-**Message body (optional)** If a body is to be written, it should be:
-
-* written in present tense.
-* include reason for change and difference in the previous behaviour
-
-**Message Footer** This should be used for referencing the issues using the following keywords: Start, Delivers, Fixes and Finishes. It should be written as:
-
-`[Start #345]`
-
-or in a case of multiple issues:
-
-`[Finishes #5438233, #5891837, #4988398]`
+    #### What does this PR do?
+    #### Description of Task to be completed?
+    #### How should this be manually tested?
+    #### Any background context you want to provide?
+    #### What are the relevant pivotal tracker stories?
+    #### Screenshots (if appropriate)
+    #### Questions:
