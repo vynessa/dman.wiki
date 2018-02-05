@@ -2,8 +2,8 @@
 
 `<type>(<scope>): <subject>` `<BLANK LINE>` `<body>` `<BLANK LINE>` `<footer>`
 
-Any line cannot be longer than a 100 characters, meaning be concise. This may require usiing the
-interactive commit message inteface using `git commit` for longer messages.
+Any line cannot be longer than a 100 characters, meaning be concise. This may require using the
+interactive commit message interface using `git commit` for longer messages.
 
 **Subject line** `<type>` should be:
 
